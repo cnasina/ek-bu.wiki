@@ -1,4 +1,4 @@
-The choice between Heplex lightweight block and clay block depends on many factors that must be considered. Each of the products has differences that make it easy to determine which one is perfect for your project by comparing Heplex block with clay . The difference between Heplex block and clay is so great that the [ICAD Sazeh](https://ekaadsaze.com/) team plans to take a special look at these important issues.
+The choice between Heplex lightweight block and clay block depends on many factors that must be considered. Each of the products has differences that make it easy to determine which one is perfect for your project by comparing Heplex block with clay . The difference between Heplex block and clay is so great that the team plans to take a special look at these important issues.
 What is a clay block?
 Clay blocks are one of the most widely used materials in Chinese walls and come in a variety of sizes and shapes. These blocks are made from a mixture of clay and other materials such as lime. The manufacturing process involves placing the mixture in molds and firing it in a kiln at high temperatures.
 What is a Heplex or AAC block?
