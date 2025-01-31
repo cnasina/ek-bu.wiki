@@ -31,4 +31,4 @@ Since the larger dimensions of the Heplex block reduce the number of your orders
 
 In addition, the Heplex block adhesive, which is specific to these blocks, is used instead of cement, which saves a lot of money. The consumption of Heplex special adhesive for these blocks is about 25% less than the mortar for clay blocks. Also, when clay blocks are used for a porcelain wall, there is a need for plaster and other materials to smooth their surface, while Heplex blocks have a smooth surface and do not require plaster under the work, which helps reduce plastering costs.
 
-source: [مقایسه بلوک هبلکس با سفال](https://ekaadsaze.com/%d9%85%d9%82%d8%a7%db%8c%d8%b3%d9%87-%d8%a8%d9%84%d9%88%da%a9-%d9%87%d8%a8%d9%84%da%a9%d8%b3-%d8%a8%d8%a7-%d8%b3%d9%81%d8%a7%d9%84/)
+source: [Comparing Heplex blocks with clay](https://ekaadsaze.com/%d9%85%d9%82%d8%a7%db%8c%d8%b3%d9%87-%d8%a8%d9%84%d9%88%da%a9-%d9%87%d8%a8%d9%84%da%a9%d8%b3-%d8%a8%d8%a7-%d8%b3%d9%81%d8%a7%d9%84/)
